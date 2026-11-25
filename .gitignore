@@ -1,0 +1,9 @@
+node_modules/
+.vercel/
+.env
+.env.*
+data/
+*.exe
+*.tmp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index.js" },
+    { "source": "/series/(.*)", "destination": "/index.html" },
+    { "source": "/number/(.*)", "destination": "/index.html" },
+    { "source": "/favourites", "destination": "/index.html" },
+    { "source": "/cart", "destination": "/index.html" },
+    { "source": "/admin", "destination": "/index.html" },
+    { "source": "/admin/(.*)", "destination": "/index.html" }
+  ]
+}
