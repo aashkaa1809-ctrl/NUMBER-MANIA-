@@ -60,8 +60,8 @@ function defaultSettings() {
   return {
     businessName: 'NUMBER MANIA',
     tagline: 'Curated VIP & Signature Mobile Numbers',
-    whatsappNumber: '919820000000',
-    phoneNumber: '+91 98200 00000',
+    whatsappNumber: '917404100100',
+    phoneNumber: '+91 74041 00100',
     email: 'concierge@numbermania.in',
     address: 'Suite 402, Prestige Crown Tower, Mumbai, India',
     currencySymbol: '₹',

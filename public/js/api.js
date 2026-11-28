@@ -55,7 +55,7 @@
   }
 
   function buildWhatsAppUrl(whatsappNumber, text) {
-    const clean = extractDigits(whatsappNumber || '919820000000');
+    const clean = extractDigits(whatsappNumber || '917404100100');
     return 'https://wa.me/' + clean + '?text=' + encodeURIComponent(text || '');
   }
 
